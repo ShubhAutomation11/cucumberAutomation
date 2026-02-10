@@ -1,0 +1,10 @@
+#Data values for Orange HR application
+baseUrlhr=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+userNamehr=Admin
+passwordhr=admin123
+
+#Data Values for SauceDemo Application
+baseUrlSauce=https://www.saucedemo.com
+userNameSauce=shubh
+passwordSauce=secret_sauce1111
+
